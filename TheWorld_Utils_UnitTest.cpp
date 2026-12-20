@@ -1,8 +1,6 @@
 #include "pch.h"
-#include "CppUnitTest.h"
+#include "PortableTest.h"
 #include "Utils.h"
-
-using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace TheWorldUtilsUnitTest
 {
@@ -790,4 +788,13 @@ namespace TheWorldUtilsUnitTest
 			}
 		}
 	};
+}
+
+int main()
+{
+	PortableTest::TestRunner runner;
+	runner.run("TheWorldUtilsUnitTests", "NamedDataBufferTest", [] { TheWorldUtilsUnitTest::TheWorldUtilsUnitTests test; test.NamedDataBufferTest(); });
+	runner.run("TheWorldUtilsUnitTests", "HalfFloatTest", [] { TheWorldUtilsUnitTest::TheWorldUtilsUnitTests test; test.HalfFloatTest(); });
+	runner.run("TheWorldUtilsUnitTests", "Uint16HeightFloatTest", [] { TheWorldUtilsUnitTest::TheWorldUtilsUnitTests test; test.Uint16HeightFloatTest(); });
+	return runner.finish();
 }
