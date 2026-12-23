@@ -459,7 +459,6 @@ namespace TheWorldUtilsUnitTest
 			namedDataBuffer.getNames(names);
 
 			// Groups
-			int32_1 = 888;
 			std::string name = std::string("Group_1.") + nome_Int32_4;
 			namedDataBuffer.add<int32_t>(int32_4, name);
 			b = namedDataBuffer.get(int32_out, name, _flags);
@@ -765,9 +764,6 @@ namespace TheWorldUtilsUnitTest
 
 		TEST_METHOD(Uint16HeightFloatTest)
 		{
-			float fHeightMinFloat = TheWorld_Utils::MeshCacheBuffer::uint16HeightMinFloat();				// -10922.3330
-			float fHeightMaxFloat = TheWorld_Utils::MeshCacheBuffer::uint16HeightMaxFloat();				// 10922.6670
-
 			std::vector<float> testHeights = { -10922.3330f, -10922.0f, -10921.5f, -10921.0f, -10920.5f, -10920.0f, 0.0f, 10920.0f, 10920.5f, 10921.0f, 10921.5f, 10922.0f, 10922.6670f, 2700.87183f, 2700.57183f, 2700.5f, 2700.0f, 2700.3f, 2700.499f };
 			std::vector<uint16_t> computedHeightsUint16_1;
 			std::vector<float> computedHeightsFloat_1;
