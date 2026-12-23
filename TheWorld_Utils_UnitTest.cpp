@@ -54,7 +54,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(int32_1 == int32_out);
 
-			namedDataBuffer.remove(nome_Int32_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Int32_1));
 			b = namedDataBuffer.get<int32_t>(int32_out, nome_Int32_1, _flags);
 			Assert::IsFalse(b);
 
@@ -74,7 +74,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(int64_1 == int64_out);
 
-			namedDataBuffer.remove(nome_Int64_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Int64_1));
 			b = namedDataBuffer.get<int64_t>(int64_out, nome_Int64_1, _flags);
 			Assert::IsFalse(b);
 
@@ -95,7 +95,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(size_1 == size_out);
 
-			namedDataBuffer.remove(nome_Size_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Size_1));
 			b = namedDataBuffer.get<size_t>(size_out, nome_Size_1, _flags);
 			Assert::IsFalse(b);
 
@@ -116,7 +116,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(float_1 == float_out);
 
-			namedDataBuffer.remove(nome_Float_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Float_1));
 			b = namedDataBuffer.get<float>(float_out, nome_Float_1, _flags);
 			Assert::IsFalse(b);
 
@@ -143,7 +143,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(double_2 == double_out);
 
-			namedDataBuffer.remove(nome_Double_2);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Double_2));
 			b = namedDataBuffer.get<double>(double_out, nome_Double_2, _flags);
 			Assert::IsFalse(b);
 
@@ -159,7 +159,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(string_1 == string_out);
 
-			namedDataBuffer.remove(nome_String_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_String_1));
 			b = namedDataBuffer.get(string_out, nome_String_1, _flags);
 			Assert::IsFalse(b);
 
@@ -193,7 +193,7 @@ namespace TheWorldUtilsUnitTest
 			Assert::IsTrue(b);
 			Assert::IsTrue(buffer_1 == buffer_out);
 
-			namedDataBuffer.remove(nome_Buffer_1);
+			Assert::IsTrue(namedDataBuffer.remove(nome_Buffer_1));
 			b = namedDataBuffer.get(buffer_out, nome_Buffer_1, _flags);
 			Assert::IsFalse(b);
 
