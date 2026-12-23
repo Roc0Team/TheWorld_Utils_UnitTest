@@ -561,8 +561,8 @@ namespace TheWorldUtilsUnitTest
 					int32_t value = std::get<int32_t>(variant);
 					Assert::IsTrue(value == std::get<int32_t>(namedDataBuffer.getVariant<int32_t>(name, _flags)));
 					Assert::IsTrue(value == data.get<int32_t>());
-					Assert::IsTrue(value == (int32_t)data);		// operator cast to int32_t
-					Assert::IsTrue(value == int32_t(data));		// operator cast to int32_t
+					Assert::IsTrue(value == static_cast<int32_t>(data));		// operator cast to int32_t
+					Assert::IsTrue(value == static_cast<int32_t>(data));		// operator cast to int32_t
 				}
 				else if (data.type() == TheWorld_Utils::NamedDataBuffer::Type::Int64)
 				{
@@ -570,8 +570,8 @@ namespace TheWorldUtilsUnitTest
 					int64_t value = std::get<int64_t>(variant);
 					Assert::IsTrue(value == std::get<int64_t>(namedDataBuffer.getVariant<int64_t>(name, _flags)));
 					Assert::IsTrue(value == data.get<int64_t>());
-					Assert::IsTrue(value == (int64_t)data);		// operator cast to int64_t
-					Assert::IsTrue(value == int64_t(data));		// operator cast to int64_t
+					Assert::IsTrue(value == static_cast<int64_t>(data));		// operator cast to int64_t
+					Assert::IsTrue(value == static_cast<int64_t>(data));		// operator cast to int64_t
 				}
 				else if (data.type() == TheWorld_Utils::NamedDataBuffer::Type::Size)
 				{
@@ -579,8 +579,8 @@ namespace TheWorldUtilsUnitTest
 					size_t value = std::get<size_t>(variant);
 					Assert::IsTrue(value == std::get<size_t>(namedDataBuffer.getVariant<size_t>(name, _flags)));
 					Assert::IsTrue(value == data.get<size_t>());
-					Assert::IsTrue(value == (size_t)data);		// operator cast to size_t
-					Assert::IsTrue(value == size_t(data));		// operator cast to size_t
+					Assert::IsTrue(value == static_cast<size_t>(data));		// operator cast to size_t
+					Assert::IsTrue(value == static_cast<size_t>(data));		// operator cast to size_t
 				}
 				else if (data.type() == TheWorld_Utils::NamedDataBuffer::Type::Float)
 				{
@@ -588,8 +588,8 @@ namespace TheWorldUtilsUnitTest
 					float value = std::get<float>(variant);
 					Assert::IsTrue(value == std::get<float>(namedDataBuffer.getVariant<float>(name, _flags)));
 					Assert::IsTrue(value == data.get<float>());
-					Assert::IsTrue(value == (float)data);		// operator cast to float
-					Assert::IsTrue(value == float(data));		// operator cast to float
+					Assert::IsTrue(value == static_cast<float>(data));		// operator cast to float
+					Assert::IsTrue(value == static_cast<float>(data));		// operator cast to float
 				}
 				else if (data.type() == TheWorld_Utils::NamedDataBuffer::Type::Double)
 				{
@@ -597,8 +597,8 @@ namespace TheWorldUtilsUnitTest
 					double value = std::get<double>(variant);
 					Assert::IsTrue(value == std::get<double>(namedDataBuffer.getVariant<double>(name, _flags)));
 					Assert::IsTrue(value == data.get<double>());
-					Assert::IsTrue(value == (double)data);		// operator cast to double
-					Assert::IsTrue(value == double(data));		// operator cast to double
+					Assert::IsTrue(value == static_cast<double>(data));		// operator cast to double
+					Assert::IsTrue(value == static_cast<double>(data));		// operator cast to double
 				}
 				else if (data.type() == TheWorld_Utils::NamedDataBuffer::Type::String)
 				{
@@ -616,7 +616,7 @@ namespace TheWorldUtilsUnitTest
 					TheWorld_Utils::MemoryBuffer value = std::get<TheWorld_Utils::MemoryBuffer>(variant);
 					Assert::IsTrue(value == std::get<TheWorld_Utils::MemoryBuffer>(namedDataBuffer.getVariant<TheWorld_Utils::MemoryBuffer>(name, _flags)));
 					Assert::IsTrue(value == data.get<TheWorld_Utils::MemoryBuffer>());
-					Assert::IsTrue(value == (TheWorld_Utils::MemoryBuffer)data);	// operator cast to TheWorld_Utils::MemoryBuffer
+					Assert::IsTrue(value == TheWorld_Utils::MemoryBuffer(data));	// operator cast to TheWorld_Utils::MemoryBuffer
 					Assert::IsTrue(value == TheWorld_Utils::MemoryBuffer(data));	// operator cast to TheWorld_Utils::MemoryBuffer
 					Assert::IsTrue(value == static_cast<TheWorld_Utils::MemoryBuffer>(data));	// operator cast to TheWorld_Utils::MemoryBuffer
 				}
